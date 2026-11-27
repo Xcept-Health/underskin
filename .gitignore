@@ -1,0 +1,9 @@
+node_modules/
+dist/
+public/mediapipe/
+underskin.html
+bodyparts3d
+*.raw.glb
+__pycache__/
+.DS_Store
+*.log

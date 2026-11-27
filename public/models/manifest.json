@@ -1,0 +1,666 @@
+{
+ "source": "BodyParts3D, © The Database Center for Life Science, CC BY-SA 2.1 Japan",
+ "units": "cm, repère canonical face model MediaPipe",
+ "jawPivot": [
+  0.0,
+  0.508,
+  -3.129
+ ],
+ "labels": {
+  "Globe oculaire": {
+   "layer": "eyes",
+   "jaw": false,
+   "anchors": [
+    [
+     -1.57,
+     2.175,
+     2.897
+    ]
+   ]
+  },
+  "Muscle frontal": {
+   "layer": "muscles",
+   "jaw": false,
+   "anchors": [
+    [
+     -3.512,
+     7.851,
+     4.102
+    ],
+    [
+     4.045,
+     7.984,
+     3.842
+    ]
+   ]
+  },
+  "Orbiculaire de l’œil": {
+   "layer": "muscles",
+   "jaw": false,
+   "anchors": [
+    [
+     -3.744,
+     2.699,
+     3.911
+    ],
+    [
+     4.136,
+     2.667,
+     3.717
+    ]
+   ]
+  },
+  "Grand zygomatique": {
+   "layer": "muscles",
+   "jaw": false,
+   "anchors": [
+    [
+     -4.479,
+     -2.241,
+     2.422
+    ],
+    [
+     4.951,
+     -1.937,
+     2.319
+    ]
+   ]
+  },
+  "Muscle mentonnier": {
+   "layer": "muscles",
+   "jaw": false,
+   "anchors": [
+    [
+     -0.755,
+     -7.51,
+     3.897
+    ],
+    [
+     0.824,
+     -7.566,
+     3.888
+    ]
+   ]
+  },
+  "Abaisseur de l’angle de la bouche": {
+   "layer": "muscles",
+   "jaw": false,
+   "anchors": [
+    [
+     -2.786,
+     -7.018,
+     2.543
+    ],
+    [
+     3.235,
+     -6.629,
+     2.436
+    ]
+   ]
+  },
+  "Orbiculaire de la bouche": {
+   "layer": "muscles",
+   "jaw": false,
+   "anchors": [
+    [
+     0.061,
+     -5.141,
+     4.993
+    ]
+   ]
+  },
+  "Masséter": {
+   "layer": "muscles",
+   "jaw": false,
+   "anchors": [
+    [
+     -5.458,
+     -2.884,
+     -1.302
+    ],
+    [
+     5.633,
+     -2.644,
+     -1.455
+    ]
+   ]
+  },
+  "Muscle temporal": {
+   "layer": "muscles",
+   "jaw": false,
+   "anchors": [
+    [
+     -6.929,
+     4.347,
+     -2.313
+    ],
+    [
+     7.193,
+     4.463,
+     -2.527
+    ]
+   ]
+  },
+  "Os frontal": {
+   "layer": "skull",
+   "jaw": false,
+   "anchors": [
+    [
+     0.38,
+     8.677,
+     3.659
+    ]
+   ]
+  },
+  "Os occipital": {
+   "layer": "skull",
+   "jaw": false,
+   "anchors": [
+    [
+     0.266,
+     1.503,
+     -11.607
+    ]
+   ]
+  },
+  "Os temporal": {
+   "layer": "skull",
+   "jaw": false,
+   "anchors": [
+    [
+     -5.374,
+     0.874,
+     -4.262
+    ],
+    [
+     5.831,
+     1.072,
+     -4.346
+    ]
+   ]
+  },
+  "Mandibule (mâchoire inf.)": {
+   "layer": "skull",
+   "jaw": true,
+   "anchors": [
+    [
+     1.417,
+     -6.136,
+     2.475
+    ]
+   ]
+  },
+  "Os pariétal": {
+   "layer": "skull",
+   "jaw": false,
+   "anchors": [
+    [
+     -4.72,
+     12.172,
+     -8.712
+    ],
+    [
+     5.24,
+     11.922,
+     -8.699
+    ]
+   ]
+  },
+  "Os zygomatique (pommette)": {
+   "layer": "skull",
+   "jaw": false,
+   "anchors": [
+    [
+     -5.062,
+     0.677,
+     1.597
+    ],
+    [
+     5.209,
+     0.709,
+     1.594
+    ]
+   ]
+  },
+  "Os nasal": {
+   "layer": "skull",
+   "jaw": false,
+   "anchors": [
+    [
+     -0.431,
+     2.01,
+     4.925
+    ],
+    [
+     0.411,
+     2.34,
+     4.944
+    ]
+   ]
+  },
+  "Maxillaire (mâchoire sup.)": {
+   "layer": "skull",
+   "jaw": false,
+   "anchors": [
+    [
+     -1.92,
+     -1.789,
+     3.191
+    ],
+    [
+     2.358,
+     -1.865,
+     2.764
+    ]
+   ]
+  },
+  "Muscle nasal": {
+   "layer": "muscles",
+   "jaw": false,
+   "anchors": [
+    [
+     -0.862,
+     1.367,
+     4.854
+    ],
+    [
+     1.115,
+     1.161,
+     4.808
+    ]
+   ]
+  },
+  "Dents": {
+   "layer": "skull",
+   "jaw": false,
+   "anchors": [
+    [
+     -0.433,
+     -3.939,
+     5.124
+    ],
+    [
+     0.644,
+     -4.001,
+     5.116
+    ],
+    [
+     -0.199,
+     -6.174,
+     4.12
+    ],
+    [
+     0.31,
+     -6.16,
+     4.13
+    ]
+   ]
+  },
+  "Bulbe rachidien": {
+   "layer": "brain",
+   "jaw": false,
+   "anchors": [
+    [
+     0.067,
+     -0.846,
+     -6.052
+    ],
+    [
+     -0.091,
+     6.495,
+     -4.27
+    ],
+    [
+     0.262,
+     6.474,
+     -4.473
+    ]
+   ]
+  },
+  "Pont (tronc cérébral)": {
+   "layer": "brain",
+   "jaw": false,
+   "anchors": [
+    [
+     0.06,
+     2.031,
+     -5.177
+    ]
+   ]
+  },
+  "Cervelet": {
+   "layer": "brain",
+   "jaw": false,
+   "anchors": [
+    [
+     0.062,
+     1.184,
+     -8.35
+    ]
+   ]
+  },
+  "Lobe frontal": {
+   "layer": "brain",
+   "jaw": false,
+   "anchors": [
+    [
+     -1.892,
+     11.415,
+     -0.956
+    ],
+    [
+     0.964,
+     11.084,
+     -1.263
+    ]
+   ]
+  },
+  "Lobe pariétal": {
+   "layer": "brain",
+   "jaw": false,
+   "anchors": [
+    [
+     -4.197,
+     10.602,
+     -6.668
+    ],
+    [
+     3.596,
+     10.728,
+     -6.973
+    ]
+   ]
+  },
+  "Lobe temporal": {
+   "layer": "brain",
+   "jaw": false,
+   "anchors": [
+    [
+     -6.047,
+     4.745,
+     -6.086
+    ],
+    [
+     5.992,
+     4.266,
+     -5.906
+    ]
+   ]
+  },
+  "Lobe occipital": {
+   "layer": "brain",
+   "jaw": false,
+   "anchors": [
+    [
+     -1.981,
+     4.404,
+     -10.699
+    ],
+    [
+     2.167,
+     4.415,
+     -10.707
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "right": {
+   "bones": [
+    {
+     "id": "FMA24464",
+     "name": "right first metacarpal bone",
+     "label": "Métacarpien",
+     "a": 1,
+     "b": 2,
+     "len": 4.79
+    },
+    {
+     "id": "FMA24450",
+     "name": "proximal phalanx of right thumb",
+     "label": "Phalange proximale",
+     "a": 2,
+     "b": 3,
+     "len": 3.116
+    },
+    {
+     "id": "FMA24459",
+     "name": "distal phalanx of right thumb",
+     "label": "Phalange distale",
+     "a": 3,
+     "b": 4,
+     "len": 2.492
+    },
+    {
+     "id": "FMA24451",
+     "name": "proximal phalanx of right index finger",
+     "label": "Phalange proximale",
+     "a": 5,
+     "b": 6,
+     "len": 4.051
+    },
+    {
+     "id": "FMA24455",
+     "name": "middle phalanx of right index finger",
+     "label": "Phalange moyenne",
+     "a": 6,
+     "b": 7,
+     "len": 2.551
+    },
+    {
+     "id": "FMA24460",
+     "name": "distal phalanx of right index finger",
+     "label": "Phalange distale",
+     "a": 7,
+     "b": 8,
+     "len": 1.936
+    },
+    {
+     "id": "FMA24452",
+     "name": "proximal phalanx of right middle finger",
+     "label": "Phalange proximale",
+     "a": 9,
+     "b": 10,
+     "len": 4.504
+    },
+    {
+     "id": "FMA24456",
+     "name": "middle phalanx of right middle finger",
+     "label": "Phalange moyenne",
+     "a": 10,
+     "b": 11,
+     "len": 3.057
+    },
+    {
+     "id": "FMA24461",
+     "name": "distal phalanx of right middle finger",
+     "label": "Phalange distale",
+     "a": 11,
+     "b": 12,
+     "len": 1.859
+    },
+    {
+     "id": "FMA24453",
+     "name": "proximal phalanx of right ring finger",
+     "label": "Phalange proximale",
+     "a": 13,
+     "b": 14,
+     "len": 4.207
+    },
+    {
+     "id": "FMA24457",
+     "name": "middle phalanx of right ring finger",
+     "label": "Phalange moyenne",
+     "a": 14,
+     "b": 15,
+     "len": 3.013
+    },
+    {
+     "id": "FMA24462",
+     "name": "distal phalanx of right ring finger",
+     "label": "Phalange distale",
+     "a": 15,
+     "b": 16,
+     "len": 1.584
+    },
+    {
+     "id": "FMA24454",
+     "name": "proximal phalanx of right little finger",
+     "label": "Phalange proximale",
+     "a": 17,
+     "b": 18,
+     "len": 3.449
+    },
+    {
+     "id": "FMA24458",
+     "name": "middle phalanx of right little finger",
+     "label": "Phalange moyenne",
+     "a": 18,
+     "b": 19,
+     "len": 2.252
+    },
+    {
+     "id": "FMA24463",
+     "name": "distal phalanx of right little finger",
+     "label": "Phalange distale",
+     "a": 19,
+     "b": 20,
+     "len": 1.684
+    }
+   ],
+   "palmScale": 9.349
+  },
+  "left": {
+   "bones": [
+    {
+     "id": "FMA24465",
+     "name": "left first metacarpal bone",
+     "label": "Métacarpien",
+     "a": 1,
+     "b": 2,
+     "len": 4.783
+    },
+    {
+     "id": "FMA65470",
+     "name": "proximal phalanx of left thumb",
+     "label": "Phalange proximale",
+     "a": 2,
+     "b": 3,
+     "len": 3.157
+    },
+    {
+     "id": "FMA23951",
+     "name": "distal phalanx of left thumb",
+     "label": "Phalange distale",
+     "a": 3,
+     "b": 4,
+     "len": 2.497
+    },
+    {
+     "id": "FMA71915",
+     "name": "proximal phalanx of left index finger",
+     "label": "Phalange proximale",
+     "a": 5,
+     "b": 6,
+     "len": 4.019
+    },
+    {
+     "id": "FMA23938",
+     "name": "middle phalanx of left index finger",
+     "label": "Phalange moyenne",
+     "a": 6,
+     "b": 7,
+     "len": 2.547
+    },
+    {
+     "id": "FMA23953",
+     "name": "distal phalanx of left index finger",
+     "label": "Phalange distale",
+     "a": 7,
+     "b": 8,
+     "len": 1.924
+    },
+    {
+     "id": "FMA71908",
+     "name": "proximal phalanx of left middle finger",
+     "label": "Phalange proximale",
+     "a": 9,
+     "b": 10,
+     "len": 4.493
+    },
+    {
+     "id": "FMA23940",
+     "name": "middle phalanx of left middle finger",
+     "label": "Phalange moyenne",
+     "a": 10,
+     "b": 11,
+     "len": 3.05
+    },
+    {
+     "id": "FMA23955",
+     "name": "distal phalanx of left middle finger",
+     "label": "Phalange distale",
+     "a": 11,
+     "b": 12,
+     "len": 1.844
+    },
+    {
+     "id": "FMA71916",
+     "name": "proximal phalanx of left ring finger",
+     "label": "Phalange proximale",
+     "a": 13,
+     "b": 14,
+     "len": 4.203
+    },
+    {
+     "id": "FMA23942",
+     "name": "middle phalanx of left ring finger",
+     "label": "Phalange moyenne",
+     "a": 14,
+     "b": 15,
+     "len": 3.012
+    },
+    {
+     "id": "FMA23957",
+     "name": "distal phalanx of left ring finger",
+     "label": "Phalange distale",
+     "a": 15,
+     "b": 16,
+     "len": 1.589
+    },
+    {
+     "id": "FMA66791",
+     "name": "proximal phalanx of left little finger",
+     "label": "Phalange proximale",
+     "a": 17,
+     "b": 18,
+     "len": 3.444
+    },
+    {
+     "id": "FMA23944",
+     "name": "middle phalanx of left little finger",
+     "label": "Phalange moyenne",
+     "a": 18,
+     "b": 19,
+     "len": 2.238
+    },
+    {
+     "id": "FMA23959",
+     "name": "distal phalanx of left little finger",
+     "label": "Phalange distale",
+     "a": 19,
+     "b": 20,
+     "len": 1.639
+    }
+   ],
+   "palmScale": 9.346
+  }
+ },
+ "triangles": {
+  "brain": 276168,
+  "eyes": 17998,
+  "muscles": 104566,
+  "skull": 124604,
+  "jaw": 21590
+ }
+}
